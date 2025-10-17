@@ -1,0 +1,1 @@
+{"version":3,"file":"searchController.d.ts","sourceRoot":"","sources":["../../src/controllers/searchController.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,OAAO,EAAE,QAAQ,EAAE,MAAM,SAAS,CAAC;AAI5C,UAAU,aAAc,SAAQ,OAAO;IACrC,IAAI,EAAE;QACJ,KAAK,EAAE,MAAM,CAAC;QACd,IAAI,CAAC,EAAE,MAAM,CAAC;KACf,CAAC;CACH;AAED,eAAO,MAAM,eAAe,GAAU,KAAK,aAAa,EAAE,KAAK,QAAQ,4DAsCtE,CAAC"}
